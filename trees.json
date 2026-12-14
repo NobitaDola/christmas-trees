@@ -1,0 +1,62 @@
+{
+  "title": "四棵圣诞树",
+  "language": "zh-CN",
+  "trees": [
+    {
+      "id": "01",
+      "name": "极光冰湖",
+      "title_en": "Aurora on Ice",
+      "description": "星光落入冰湖，霜枝从涟漪里长出来。",
+      "url": "https://nobitadola.github.io/christmas-trees/01-aurora.html",
+      "preview": "https://raw.githubusercontent.com/NobitaDola/christmas-trees/main/previews/01-aurora.jpg",
+      "preview_wide": "https://raw.githubusercontent.com/NobitaDola/christmas-trees/main/previews/01-aurora-wide.jpg",
+      "file": "01-aurora.html",
+      "raw_html": "https://raw.githubusercontent.com/NobitaDola/christmas-trees/main/01-aurora.html",
+      "download": "https://github.com/NobitaDola/christmas-trees/releases/latest/download/01-aurora.html",
+      "controls": "拖动树冠看冰晶折光。双击或按 R，重看星光落入冰湖。",
+      "sha256": "f5923a3b606cc10089a742dee0add4415aaa3c2bb33999936ea7c9f65c4f73dd"
+    },
+    {
+      "id": "02",
+      "name": "冰蓝星钟",
+      "title_en": "The Winter Dial",
+      "description": "秒针指向午夜，金月掠过蓝杉。",
+      "url": "https://nobitadola.github.io/christmas-trees/02-clock.html",
+      "preview": "https://raw.githubusercontent.com/NobitaDola/christmas-trees/main/previews/02-clock.jpg",
+      "preview_wide": "https://raw.githubusercontent.com/NobitaDola/christmas-trees/main/previews/02-clock-wide.jpg",
+      "file": "02-clock.html",
+      "raw_html": "https://raw.githubusercontent.com/NobitaDola/christmas-trees/main/02-clock.html",
+      "download": "https://github.com/NobitaDola/christmas-trees/releases/latest/download/02-clock.html",
+      "controls": "星钟展开后轻点或按 C 拨动秒针。按 H 显隐祝福，双击或按 R 重播。",
+      "sha256": "ddf44501ed071eda971e81863de11335cddb23e1faa7bc5029620816f56357cb"
+    },
+    {
+      "id": "03",
+      "name": "玫瑰星系",
+      "title_en": "A Galaxy of Roses",
+      "description": "玫瑰舒展成树，蝶翼停在信边。",
+      "url": "https://nobitadola.github.io/christmas-trees/03-rose.html?play=1",
+      "preview": "https://raw.githubusercontent.com/NobitaDola/christmas-trees/main/previews/03-rose.jpg",
+      "preview_wide": "https://raw.githubusercontent.com/NobitaDola/christmas-trees/main/previews/03-rose-wide.jpg",
+      "file": "03-rose.html",
+      "raw_html": "https://raw.githubusercontent.com/NobitaDola/christmas-trees/main/03-rose.html",
+      "download": "https://github.com/NobitaDola/christmas-trees/releases/latest/download/03-rose.html",
+      "controls": "点亮后轻点画面或按 G，在星系和树之间切换。点「写祝福」改写信笺。",
+      "sha256": "1d1ee7e8cf396813d75e16fdb309cc0863ea2be53d7717dd1b7e323c6b810d05"
+    },
+    {
+      "id": "04",
+      "name": "雪林焰火",
+      "title_en": "The Christmas Express",
+      "description": "小火车绕过礼物，灯火一路亮到树梢。",
+      "url": "https://nobitadola.github.io/christmas-trees/04-express.html",
+      "preview": "https://raw.githubusercontent.com/NobitaDola/christmas-trees/main/previews/04-express.jpg",
+      "preview_wide": "https://raw.githubusercontent.com/NobitaDola/christmas-trees/main/previews/04-express-wide.jpg",
+      "file": "04-express.html",
+      "raw_html": "https://raw.githubusercontent.com/NobitaDola/christmas-trees/main/04-express.html",
+      "download": "https://github.com/NobitaDola/christmas-trees/releases/latest/download/04-express.html",
+      "controls": "轻点夜空放烟花。双击或按 R，跟着小火车再走一程。",
+      "sha256": "50e960fc046a11f38277b3c3c18b74214777339c76c47d9db4eefae9dfb3822e"
+    }
+  ]
+}
